@@ -13,5 +13,8 @@ namespace ProyectoPOO.Entities
         [Required]
         [Column("descripcion")]
         public string? Descripcion { get; set; }
+
+        // Una categoria puede tener varios reportes asociados.
+        public ICollection<ReporteEntity> Reportes { get; set; } = new List<ReporteEntity>();
     }
 }
