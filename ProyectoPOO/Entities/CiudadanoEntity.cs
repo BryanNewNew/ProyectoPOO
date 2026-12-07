@@ -17,5 +17,8 @@ namespace ProyectoPOO.Entities
         [Required]
         [Column("telefono")]
         public string? Telefono { get; set; }
+
+         // Un ciudadano puede realizar varios reportes.
+        public ICollection<ReporteEntity> Reportes { get; set; } = new List<ReporteEntity>();
     }
 }
