@@ -1,0 +1,16 @@
+info:
+  name: 05-EliminarCiudadano
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: "{{PATH_URL}}/ciudadanos/981E64B4-CED7-4CCD-9525-E523B9CD3522"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

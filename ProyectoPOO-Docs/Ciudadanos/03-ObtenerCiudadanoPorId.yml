@@ -1,0 +1,16 @@
+info:
+  name: 03-ObtenerCiudadanoPorId
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: "{{PATH_URL}}/ciudadanos/08602FFB-435D-462B-B78C-2891CA661D0A"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

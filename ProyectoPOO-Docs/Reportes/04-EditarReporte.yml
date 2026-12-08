@@ -1,0 +1,23 @@
+info:
+  name: 04-EditarReporte
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{PATH_URL}}/reportes/D6829ABC-F2B5-440E-B0AA-2A75142887BB"
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Problemas de luz zona norte",
+        "descripcion": "En la zona norte de santa rosa la luz a fallado toda la semana del 07/12/2026"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
