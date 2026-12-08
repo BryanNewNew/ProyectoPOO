@@ -5,7 +5,15 @@ info:
 
 http:
   method: PUT
-  url: ""
+  url: "{{PATH_URL}}/ciudadanos/08602FFB-435D-462B-B78C-2891CA661D0A"
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Jan Osejo Reyes",
+        "correo": "Jan@gmail.com",
+        "telefono": "3453-7890"
+      }
   auth: inherit
 
 settings:
