@@ -9,6 +9,10 @@ var builder = WebApplication.CreateBuilder(args);
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 
+
+builder.Services.AddControllers();
+
+
 // Configuracion de la conexion a SQLite.
 builder.Services.AddDbContext<ReportesDbContext>(options =>
     options.UseSqlite(
