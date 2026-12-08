@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using ProyectoPOO.Database;
+using ProyectoPOO.Services.Categorias;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -8,11 +9,17 @@ var builder = WebApplication.CreateBuilder(args);
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 
+
+builder.Services.AddControllers();
+
+
 // Configuracion de la conexion a SQLite.
 builder.Services.AddDbContext<ReportesDbContext>(options =>
     options.UseSqlite(
         builder.Configuration.GetConnectionString("ReportesConnection")));
 
+// Registro del servicio de Categoria.
+builder.Services.AddTransient<ICategoriaService, CategoriaService>();
 
 var app = builder.Build();
 
