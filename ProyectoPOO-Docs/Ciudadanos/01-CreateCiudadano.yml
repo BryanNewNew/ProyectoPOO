@@ -1,0 +1,16 @@
+info:
+  name: 01-CreateCiudadano
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{PATH_URL}}/categorias"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
