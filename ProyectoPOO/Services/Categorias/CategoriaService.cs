@@ -7,7 +7,7 @@ using ProyectoPOO.Entities;
 using ProyectoPOO.Mappers;
 using ProyectoPOO.Exceptions;
 
-namespace ReportesCiudadanos.API.Services.Categorias
+namespace ProyectoPOO.Services.Categorias
 {
     public class CategoriaService : ICategoriaService
     {
