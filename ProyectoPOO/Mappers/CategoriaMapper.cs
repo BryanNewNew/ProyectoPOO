@@ -1,7 +1,7 @@
 using ProyectoPOO.Dtos.Categorias;
 using ProyectoPOO.Entities;
 
-namespace ReportesCiudadanos.API.Mappers
+namespace ProyectoPOO.Mappers
 {
     public static class CategoriaMapper
     {
