@@ -1,7 +1,7 @@
 using ProyectoPOO.Dtos.Common;
 using ProyectoPOO.Dtos.Categorias;
 
-namespace ReportesCiudadanos.API.Services.Categorias
+namespace ProyectoPOO.Services.Categorias
 {
     public interface ICategoriaService
     {
