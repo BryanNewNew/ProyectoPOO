@@ -5,7 +5,7 @@ info:
 
 http:
   method: DELETE
-  url: ""
+  url: "{{PATH_URL}}/categorias/547A78E6-1191-4CF8-8E38-BCE056B0CFEE"
   auth: inherit
 
 settings:

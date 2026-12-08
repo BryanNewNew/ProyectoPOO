@@ -10,7 +10,7 @@ http:
     type: json
     data: |-
       {
-        "nombre": "Problemas de luz",
+        "nombre": "Problemas de luz ENE",
         "descripcion": "En la zona norte de santa rosa la luz a fallado toda la semana del 07/12/2026"
       }
   auth: inherit
