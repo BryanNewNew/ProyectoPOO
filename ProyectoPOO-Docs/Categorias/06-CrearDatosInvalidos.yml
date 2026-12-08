@@ -1,0 +1,23 @@
+info:
+  name: 06-CrearDatosInvalidos
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{PATH_URL}}/categorias"
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "",
+        "descripcion": ""
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
