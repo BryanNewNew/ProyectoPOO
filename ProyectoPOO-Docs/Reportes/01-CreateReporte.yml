@@ -1,0 +1,26 @@
+info:
+  name: 01-CreateReporte
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{PATH_URL}}/reportes"
+  body:
+    type: json
+    data: |-
+      {
+        "titulo": "Corte de luz",
+        "descripcion": "En la zona norte se ha dado un corte repentino de luz que ha causado un corto circuito en los postes",
+        "ubicacion": "Santa Rosa de Copan Loma Linda",
+        "categoriaId": "12e91b91-5106-4595-bbe0-65a0f5006ee4",
+        "ciudadanoId": "981e64b4-ced7-4ccd-9525-e523b9cd3522"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -5,7 +5,7 @@ info:
 
 http:
   method: DELETE
-  url: ""
+  url: "{{PATH_URL}}/ciudadanos/981E64B4-CED7-4CCD-9525-E523B9CD3522"
   auth: inherit
 
 settings:

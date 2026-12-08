@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: ""
+  url: "{{PATH_URL}}/ciudadanos/08602FFB-435D-462B-B78C-2891CA661D0A"
   auth: inherit
 
 settings:
