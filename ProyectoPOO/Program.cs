@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using ProyectoPOO.Database;
+using ProyectoPOO.Services.Categorias;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -13,6 +14,8 @@ builder.Services.AddDbContext<ReportesDbContext>(options =>
     options.UseSqlite(
         builder.Configuration.GetConnectionString("ReportesConnection")));
 
+// Registro del servicio de Categoria.
+builder.Services.AddTransient<ICategoriaService, CategoriaService>();
 
 var app = builder.Build();
 
