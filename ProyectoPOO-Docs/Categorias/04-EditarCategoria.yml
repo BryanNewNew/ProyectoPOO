@@ -5,7 +5,14 @@ info:
 
 http:
   method: PUT
-  url: ""
+  url: "{{PATH_URL}}/categorias/D6829ABC-F2B5-440E-B0AA-2A75142887BB"
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Problemas de luz zona norte",
+        "descripcion": "En la zona norte de santa rosa la luz a fallado toda la semana del 07/12/2026"
+      }
   auth: inherit
 
 settings:

@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using ProyectoPOO.Database;
 using ProyectoPOO.Services.Categorias;
+using ProyectoPOO.Services.Ciudadanos;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -20,6 +21,7 @@ builder.Services.AddDbContext<ReportesDbContext>(options =>
 
 // Registro del servicio de Categoria.
 builder.Services.AddTransient<ICategoriaService, CategoriaService>();
+builder.Services.AddTransient<ICiudadanoService, CiudadanoService>();
 
 var app = builder.Build();
 

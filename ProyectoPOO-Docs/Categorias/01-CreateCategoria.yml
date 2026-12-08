@@ -6,6 +6,13 @@ info:
 http:
   method: POST
   url: "{{PATH_URL}}/categorias"
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Problemas de luz",
+        "descripcion": "En la zona norte de santa rosa la luz a fallado toda la semana del 07/12/2026"
+      }
   auth: inherit
 
 settings:
